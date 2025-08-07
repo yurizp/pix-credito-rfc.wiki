@@ -41,7 +41,7 @@ Os requisitos foram definidos com base em:
 * Requisitos operacionais internos;
 * Normativos e manuais do Banco Central sobre o Pix:
 
-  [[Documentação Bacen – Regulamentação Pix](https://www.bcb.gov.br/estabilidadefinanceira/pix?modalAberto=regulamentacao_pix)](https://www.bcb.gov.br/estabilidadefinanceira/pix?modalAberto=regulamentacao_pix)
+  [Documentação Bacen – Regulamentação Pix](https://www.bcb.gov.br/estabilidadefinanceira/pix?modalAberto=regulamentacao_pix)
 
 ---
 
