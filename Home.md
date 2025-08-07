@@ -98,6 +98,9 @@ Os requisitos foram definidos com base em:
   * Garantir reações rápidas em cenários de falha ou risco sistêmico.
 
 ---
+# Pix Crédito à Vista
+
+## Diagrama de Fluxo
 
 ```mermaid
 sequenceDiagram
