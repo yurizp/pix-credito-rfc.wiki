@@ -98,3 +98,36 @@ Os requisitos foram definidos com base em:
   * Garantir reações rápidas em cenários de falha ou risco sistêmico.
 
 ---
+
+```mermaid
+sequenceDiagram
+  participant Cliente as Cliente
+  participant Canais as Canais
+  participant Pix as Pix
+  participant Core as Core
+  
+
+  Cliente ->> Canais: Solicita Pix Crédito à vista
+  Canais ->> Pix: Solicita Pix Crédito à vista.
+  Pix ->> Core: Verifica limite de crédito disponível
+  Pix ->> Antifraude: Consulta antifraude
+  Antifraude -->> Pix: Resposta: Autorizado/Negado
+  alt Autorizado por Fraudes
+    Pix ->> Core: Reserva limite de crédito
+    Pix ->> SPI: Envia transação Pix
+    alt Sucesso no SPI
+      SPI -->> Pix: Confirmação
+      Pix ->> Core: Apropria reserva
+      Pix -->> Canais: Transação concluída
+      Canais -->> Cliente: Transação concluída
+    else Falha ou Timeout
+      SPI -->> Pix: Falha ou sem resposta
+      Pix ->> Core: Reverte reserva de crédito
+      Pix -->> Canais: Transação rejeitada
+      Canais -->> Cliente: Transação rejeitada
+    end
+  else Negado por Fraudes
+    Pix -->> Canais: Transação negada
+    Canais -->> Cliente: Transação negada
+  end
+```
