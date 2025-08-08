@@ -134,3 +134,10 @@ sequenceDiagram
     Canais -->> Cliente: Transação negada
   end
 ```
+
+## Arquitetura de Integração entre Squads
+
+
+<img width="1351" height="506" alt="PIX CREDITO-Página-2 drawio" src="https://github.com/user-attachments/assets/fdcd4990-b555-45eb-bf2c-7522178d627f" />
+
+
