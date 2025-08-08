@@ -17,7 +17,7 @@ O pagamento ao recebedor ocorre de forma imediata, enquanto a obrigação de pag
 
 A implantação do produto será realizada em duas fases, fundamentada em uma **arquitetura evolutiva** e incremental:
 
-### Fase 1 – MVP: Pagamento à vista
+### Fase 1 – MVP: [Pix Crédito à Vista](../Pix-Crédito-à-Vista)
 
 * Lançamento da funcionalidade com suporte exclusivo ao **Pix Crédito à vista**;
 * Foco na **agilidade**, **validação de hipóteses de negócio** e **coleta de feedbacks reais**;
