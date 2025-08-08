@@ -137,7 +137,8 @@ sequenceDiagram
 
 ## Arquitetura de Integração entre Squads
 
+![PIX CREDITO-Página-2 drawio](https://github.com/user-attachments/assets/a0fab914-2dad-49a1-9322-11ebd2f8384c)
 
-<img width="1351" height="506" alt="PIX CREDITO-Página-2 drawio" src="https://github.com/user-attachments/assets/fdcd4990-b555-45eb-bf2c-7522178d627f" />
+
 
 
