@@ -1,5 +1,3 @@
-# Pix Crédito à Vista
-
 ## Diagrama de Fluxo
 
 ```mermaid
